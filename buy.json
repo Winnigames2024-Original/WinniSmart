@@ -1,0 +1,5 @@
+{
+  "buy_aviable": "false",
+  "buy_wait_sotrudnik_message": "[WinniSmart] ",
+  "buy_wait_sotrudnik_error_message": "[WinniSmart] Ошибка 205. <СЕРВЕР>Технические неполадки с сервером! Повторите попытку позже."
+}
